@@ -1,0 +1,35 @@
+{
+  "name": "reliefgrid",
+  "description": "Match FIRMS detections to local reports and coordinate emergency supply deliveries.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/local.js --dev",
+    "start": "node --env-file-if-exists=.env server/local.js",
+    "build": "vite build",
+    "test": "node --test",
+    "build:standalone": "vite build --mode standalone --outDir standalone"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@vercel/blob": "^3.0.1",
+    "express": "^5.3.0",
+    "leaflet": "^1.9.4",
+    "lucide": "^1.96.0",
+    "lucide-react": "^1.96.0",
+    "mongodb": "^8.0.0",
+    "papaparse": "^5.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  }
+}

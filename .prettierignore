@@ -1,0 +1,4 @@
+standalone
+dist
+shared/archive.json
+package-lock.json

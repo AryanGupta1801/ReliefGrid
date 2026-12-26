@@ -1,0 +1,9 @@
+.git/
+.env*
+data/
+docs/
+test/
+dist/
+node_modules/
+scripts/
+standalone/
