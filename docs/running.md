@@ -25,7 +25,7 @@ npm test
 TEST_MONGODB_URI=mongodb://127.0.0.1:27017 npm test
 ```
 
-The first command runs the domain and importer suite. The second includes a live MongoDB test using a randomly named test database. That test creates and removes its own database. Use a development instance. GitHub Actions runs the suite against MongoDB 8 and builds both editions.
+The first command runs the domain and importer suite. The second includes a live MongoDB test using a randomly named test database. That test creates and removes its own database. Use a development instance. Each Vercel build runs the tests before bundling the app. The database integration test runs when a test database is configured. An [optional GitHub Actions template](check.yml.example) runs the full suite against MongoDB 8 and builds both editions. To enable it, copy the template to `.github/workflows/check.yml`.
 
 The geospatial fixture contains three distinct observations. Only one falls within a kilometre of the incident and within half an hour of its timestamp. Reimporting the rows inserts zero additional observations. The reservation tests cover depleted stock, rollback, confirmation, concurrent requests and partial delivery.
 
