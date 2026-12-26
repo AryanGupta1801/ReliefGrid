@@ -2,7 +2,7 @@
 
 **A disaster response exercise for Karnataka’s Western Ghats.** ReliefGrid helps a coordinator answer three different questions. Where did a satellite detect heat? What did someone on the ground report? Which depots can supply the response?
 
-[Project background](https://heyaryan.vercel.app/projects/reliefgrid/) · [Engineering note](https://heyaryan.vercel.app/writing/nasa-firms/) · [Run and deploy](docs/running.md)
+**[Open the live dashboard](https://reliefgrid-aryan.vercel.app/)** · [Project background](https://heyaryan.vercel.app/projects/reliefgrid/) · [Engineering note](https://heyaryan.vercel.app/writing/nasa-firms/) · [Run and deploy](docs/running.md)
 
 ![ReliefGrid operations overview with the Bhadra Reservoir, active incidents and kit inventory](docs/overview.jpg)
 
@@ -41,7 +41,7 @@ This is an independent portfolio project by [Aryan Gupta](https://heyaryan.verce
 
 ### Implementation
 
-**React, Vite, Leaflet, Express, Node.js 24 and MongoDB.** The same application also runs locally with SQLite. On Vercel it can use private Blob storage with conditional writes or MongoDB.
+**React, Vite, Leaflet, Express, Node.js 24 and MongoDB.** The live Vercel demo stores each visitor’s exercise in private Blob storage with conditional writes. The MongoDB adapter adds indexed spatial queries and observation history. Local development defaults to SQLite.
 
 - [Map and layer handling](src/Terrain.jsx)
 - [FIRMS ingestion and geospatial queries](server/firms.js)
